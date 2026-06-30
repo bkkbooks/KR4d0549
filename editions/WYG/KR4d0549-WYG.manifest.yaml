@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR4d0549/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR4d0549/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 傲軒吟稿
+  date: '2015-08-25 00:14:02.404118'
+  source:
+    repository: kanripo
+    path: KR4d0549
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4d0549_000-WYG.yaml, hash: 'sha256:33f4f555020409fb5d5d19e48f2c64000f4467c9d2c3eee793cd60612ffde6e1'}
+  - {seq: 1, filename: KR4d0549_001-WYG.yaml, hash: 'sha256:96b57cbb95da544b8bcc6d2b0a20ed6ae96a9896a8054e6b6f080003b077fa5d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4d0549_000-WYG.markers.yaml, hash: 'sha256:34f8d20c6ac347296a3e758fb39de0910b346b27d9d496b9f50865bf7bd0c08c'}
+  - {seq: 1, role: markers, filename: assets/KR4d0549_001-WYG.markers.yaml, hash: 'sha256:7e556efaa6f6fe84c7aafa35260fe5a72db82325f34231fef5a629d83d734e36'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4d0549_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 311
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4d0549_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 10596
+  label: 傲軒吟稿
+  type: section
+  level: 1
+hash: sha256:37da1102a640ed2f8e5df356a44f9b2b8ea19bdc6cecb8032bec8ee970a46d79
