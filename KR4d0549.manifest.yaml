@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR4d0549_000.yaml, hash: 'sha256:6db5f5f592f377b8a85b6c62830ec67ef68fa96e5f397ed29409eedc6653ae56'}
   - {seq: 1, filename: KR4d0549_001.yaml, hash: 'sha256:febeec68d4f67c9c5e5f84bec6e664966412640d2932b6834d2783bad69bc036'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4d0549_000.markers.yaml, hash: 'sha256:5335f98522087052e0d4bc170e94f057a76d62038e3db2c1cd878384ab40e0b9'}
-  - {seq: 1, role: markers, filename: assets/KR4d0549_001.markers.yaml, hash: 'sha256:4c9fe9d97df3f694d0935de038db9f669daf2d2cdc229377baab08279b2f3565'}
+  - {seq: 0, role: markers, filename: assets/KR4d0549_000.markers.yaml, hash: 'sha256:b8f5cf9f634717db4e5b61c8ba6b3c0054a7896dee3f3a1087232596e6c6205c'}
+  - {seq: 1, role: markers, filename: assets/KR4d0549_001.markers.yaml, hash: 'sha256:f660f3b53fc1d694a57010d513224be11782447d38e5271f49aa033321fd77fe'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,7 @@ table_of_contents:
   label: 傲軒吟稿
   type: section
   level: 1
-hash: sha256:6432a81acccc945a943b7c93bf732ba4d4ebec4098f9ff7a722d53fd929d8b87
+hash: sha256:646b4b4fac285337d1d7be487aa8e478b34657b120a71b4f7d40d2449a317900
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
